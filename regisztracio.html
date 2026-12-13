@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kávésziget - Regisztráció</title>
+    <link rel="stylesheet" href="./kave.css">
+</head>
+<body>
+    <header>
+        <a href="./index.html"><img src="./logo.png" alt="Kávésziget"></a>
+        <nav>
+            <a href="./kapcsolat.html" class="gomb">Kapcsolat</a>
+            <a href="./regisztracio.html" class="gomb">Regisztráció</a>
+        </nav>
+    </header>
+
+    <main>
+       
+        <div class="urlapdoboz">
+            <h1>Regisztráció</h1>
+            <form action="#" method="post">
+                <label for="teljesnev">Teljes név</label>
+                <input type="text" id="teljesnev" name="teljesnev" required>
+                <label for="email">E-mail cím</label>
+                <input type="email" id="email" name="email" required>
+                <label for="szuldatum">Születési dátum</label>
+                <input type="date" id="szuldatum" name="szuldatum" required>
+                <label for="iranyitoszam">Irányítószám (4 számjegy)</label>
+                <input type="text" id="iranyitoszam" name="iranyitoszam" pattern="\d{4}" required>
+                <label for="jelszo">Jelszó (legalább 8 karakter)</label>
+                <input type="password" id="jelszo" name="jelszo" minlength="8" required>
+                <label for="jelszo_ujra">Jelszó újra</label>
+                <input type="password" id="jelszo_ujra" name="jelszo_ujra" minlength="8" required>
+                <label for="kedvenc_kave">Kedvenc kávéd</label>
+                <select id="kedvenc_kave" name="kedvenc_kave">
+                    <option value="espresso">Espresso</option>
+                    <option value="cappuccino">Cappuccino</option>
+                    <option value="latte">Latte</option>
+                    <option value="hosszu_kave">Hosszú kávé</option>
+                </select>
+                <p class="jelolo">
+                    <input type="checkbox" id="adatkezeles" name="adatkezeles" required>
+                    <label for="adatkezeles">Elfogadom az adatkezelési tájékoztatót</label>
+                </p>
+                <button class="gomb" type="submit">Fiók létrehozása</button>
+            </form>
+
+            <p>Kérdésed van? <a href="./kapcsolat.html">Írj nekünk!</a></p>
+
+        </div>
+
+    </main>
+
+    <footer>
+        &copy; 2026 KávéSziget – Minden jog fenntartva.
+    </footer>
+</body>
+</html>
